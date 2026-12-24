@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛51视频_原创短视频大赛平台_高清视频创作社区</title>
+<meta name="description" content="每日大赛51视频是面向创作者的原创短视频赛事平台，提供每日主题赛道、高清视频展播、评审榜单与创作技巧解析，助力优质内容的发现与成长。">
+<meta name="keywords" content="每日大赛51视频,短视频大赛,原创视频平台,视频创作社区">
+<meta name="author" content="每日大赛51视频">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="每日大赛51视频_原创短视频大赛平台_高清视频创作社区">
+<meta property="og:description" content="每日大赛51视频：每日主题赛道、高清视频展播、评审榜单与创作技巧解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛51视频",
+  "url": "https://www.example.com/",
+  "description": "每日大赛51视频是面向创作者的原创短视频赛事平台，提供每日主题赛道、高清视频展播、评审榜单与创作技巧解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日大赛51视频",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f6fb5;
+  --accent:#e8623c;
+  --accent-soft:#fdf1ec;
+  --ink:#1c2331;
+  --ink-2:#46506a;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,48,86,.10);
+  --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+
+/* 顶部 */
+.bar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.25rem;max-width:var(--max);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800}
+.nav-toggle{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;display:none}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;border-radius:8px;transition:.2s}
+.nav a:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* HERO */
+.hero{background:linear-gradient(160deg,#22345c 0%,#2f4b7c 45%,#3f6fb5 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;background:radial-gradient(circle,rgba(232,98,60,.35),transparent 65%);pointer-events:none}
+.hero-in{max-width:var(--max);margin:0 auto;padding:3.6rem 1.25rem 3.2rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.16em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.3rem .8rem;border-radius:999px;margin:0 0 .9rem}
+h1{font-size:clamp(1.7rem,4.4vw,2.85rem);line-height:1.25;margin:0 0 .9rem;font-weight:800}
+h1 em{font-style:normal;color:#ffc7a8}
+.hero p{color:#dbe4f5;margin:0 0 1.5rem;font-size:1.02rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d4522c}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.hero-card h2{font-size:1rem;margin:.85rem 0 .3rem}
+.hero-card p{font-size:.86rem;color:#cfdaf0;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.2rem}
+.stat{background:rgba(255,255,255,.1);border-radius:10px;padding:.5rem .35rem;text-align:center;border:1px solid rgba(255,255,255,.18)}
+.stat b{display:block;font-size:1.05rem;color:#ffc7a8}
+.stat span{font-size:.76rem;color:#cfdaf0}
+
+/* 通用 section */
+section{padding:2.8rem 0}
+.sec-title{font-size:clamp(1.3rem,3vw,1.75rem);margin:0 0 .4rem;font-weight:800;letter-spacing:.01em}
+.sec-desc{color:var(--ink-2);margin:0 0 1.5rem;font-size:.97rem;max-width:62ch}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;margin:0 0 .35rem}
+
+/* 赛道筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{padding:.45rem .85rem;border:1px solid var(--line);border-radius:9px;font-size:.9rem;background:#fff;color:var(--ink);min-width:11rem}
+.search-box input:focus{border-color:var(--brand-2);outline:none}
+.tip{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d4ea}
+.card .thumb{position:relative;background:#e8eefb}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(28,35,49,.78);color:#fff;font-size:.72rem;padding:.16rem .55rem;border-radius:6px;letter-spacing:.04em}
+.card-body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1rem;margin:0 0 .35rem;line-height:1.45}
+.card-body p{font-size:.87rem;color:var(--ink-2);margin:0 0 .8rem;flex:1}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#75809b}
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .6rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.28rem}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* 榜单 */
+.rank-wrap{display:grid;grid-template-columns:1.4fr .9fr;gap:1.4rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.panel h3{font-size:1.05rem;margin:0 0 .8rem}
+.rank-list{list-style:none;margin:0;padding:0}
+.rank-list li{display:flex;gap:.8rem;align-items:center;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:var(--bg);color:var(--brand);font-size:.82rem;font-weight:700;display:grid;place-items:center}
+.rank-list li:nth-child(1) .rank-no{background:var(--accent);color:#fff}
+.rank-list li:nth-child(2) .rank-no{background:var(--brand-2);color:#fff}
+.rank-list li:nth-child(3) .rank-no{background:#7c96c9;color:#fff}
+.rank-list strong{display:block;font-size:.93rem;font-weight:600}
+.rank-list span{font-size:.8rem;color:#75809b}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.step b{display:block;color:var(--accent);font-size:.82rem;letter-spacing:.1em;margin-bottom:.25rem}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* 长文解析 */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.35rem}
+.article h3{margin:0 0 .5rem;font-size:1.04rem}
+.article p{margin:0 0 .65rem;font-size:.92rem;color:var(--ink-2)}
+.article p:last-child{margin-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:820px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s}
+details[open]{border-color:#bfcdea;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;padding:.85rem 0;font-size.95rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* 订阅/CTA */
+.cta{background:linear-gradient(135deg,#243a63,#3f6fb5);color:#fff;border-radius:var(--radius);padding:2rem 1.6rem;text-align:center}
+.cta h2{font-size:clamp(1.25rem,3vw,1.6rem);margin:0 0 .5rem}
+.cta p{color:#d5e0f4;margin:0 0 1.2rem;font-size:.95rem}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta input{padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;min-width:min(260px,80vw)}
+.cta input::placeholder{color:#c7d4ee}
+
+/* 页脚 */
+footer{background:#1b2540;color:#b9c6de;padding:2.2rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.88rem}
+footer a{color:#b9c6de}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8e9dbd}
+
+/* Toast & 回到顶部 */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1c2331;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:60}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;padding:2.6rem 1.25rem}
+  .rank-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.6rem .6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-in{padding:2.2rem 1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+  .card .thumb img{aspect-ratio:16/10}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stats .stat:last-child{grid-column:span 2}
+  .wrap,.bar-in{padding:0 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="logo" href="#top-anchor"><span class="logo-mark">51</span>每日大赛51视频</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#tracks">今日赛道</a>
+      <a href="#ranking">评审榜单</a>
+      <a href="#process">参赛流程</a>
+      <a href="#insight">创作解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入赛事</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">每日赛道 · 高清展播 · 公开评审</span>
+      <h1 id="hero-title">每日大赛51视频，让每一个原创镜头<em>被看见</em></h1>
+      <p>每日大赛51视频是一个面向创作者的短视频赛事与展播平台。每天开放一条主题赛道，收录高清原创作品，由专业评审与社区观众共同打分，形成公开透明的每日榜单。无论你擅长叙事短片、生活记录还是创意剪辑，都能在这里找到合适的赛道与同好。</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#tracks">查看今日赛道</a>
+        <a class="btn btn-ghost" href="#process">了解参赛流程</a>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><b>51</b><span>条并行赛道</span></div>
+        <div class="stat"><b>1,200+</b><span>每日投稿作品</span></div>
+        <div class="stat"><b>4.8</b><span>创作者满意度</span></div>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="每日大赛51视频创作者使用摄影机拍摄高清短片的工作场景" loading="lazy">
+      <h2>今日主推：城市清晨三分钟</h2>
+      <p>用第一人称视角记录一座城市醒来的过程，评审关注节奏、光影与声音层次。</p>
+    </aside>
+  </div>
+</section>
+
+<section id="tracks" aria-labelledby="tracks-title">
+  <div class="wrap">
+    <p class="kicker">DAILY TRACKS</p>
+    <h2 class="sec-title" id="tracks-title">今日赛道与作品展播</h2>
+    <p class="sec-desc">每日大赛51视频按主题划分赛道，点击标签即可筛选当前展播作品，也可用关键词搜索片名、作者或题材。所有作品均为高清导出，适配手机与桌面端播放。</p>
+
+    <div class="filters" role="group" aria-label="赛道筛选">
+      <button class="chip on" data-cat="all">全部</button>
+      <button class="chip" data-cat="city">城市记录</button>
+      <button class="chip" data-cat="craft">手艺匠人</button>
+      <button class="chip" data-cat="travel">远行见闻</button>
+      <button class="chip" data-cat="motion">动态设计</button>
+      <div class="search-box">
+        <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索作品</label>
+        <input id="q" type="search" placeholder="搜索片名 / 作者 / 题材" aria-label="搜索作品">
+      </div>
+    </div>
+    <p class="tip" id="tip" aria-live="polite">共展示 6 部作品。</p>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-cat="city" data-key="城市清晨 光影 纪录">
+        <div class="thumb"><span class="badge">城市记录</span>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="城市清晨第一缕阳光洒在街道上的高清视频画面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>城市清晨三分钟</h3>
+          <p>以固定机位加移动跟拍，记录早班公交、早餐摊与斑马线的第一波人流，声音全部现场采集。</p>
+          <div class="meta"><span>作者：林舟</span><span>03:02</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="128" aria-pressed="false">♥ 点赞 <span class="num">128</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="craft" data-key="匠人 木作 手艺">
+        <div class="thumb"><span class="badge">手艺匠人</span>
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="手艺人打磨木器的手部特写高清画面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>一把刨子的四十年</h3>
+          <p>跟随一位老木匠完成一次门框榫卯，用微距镜头呈现木屑与刀口的细节，讲述手艺的延续。</p>
+          <div class="meta"><span>作者：陈砚</span><span>04:18</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="96" aria-pressed="false">♥ 点赞 <span class="num">96</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="travel" data-key="远行 旅途 见闻">
+        <div class="thumb"><span class="badge">远行见闻</span>
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="山间公路与远行者的高清视频静帧" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>无人公路的第七天</h3>
+          <p>七天、两千公里，用航拍与车载视角交替呈现公路的重复与变化，配乐克制而留有呼吸感。</p>
+          <div class="meta"><span>作者：苏野</span><span>05:40</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="74" aria-pressed="false">♥ 点赞 <span class="num">74</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="motion" data-key="动态设计 动效 图形">
+        <div class="thumb"><span class="badge">动态设计</span>
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="动态设计作品中的几何图形与色彩运动画面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>五种线条的呼吸</h3>
+          <p>用纯动画语言探讨节奏与留白，通过线条的聚散形成情绪推进，适合作为动效学习案例。</p>
+          <div class="meta"><span>作者：吴笛</span><span>02:36</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="61" aria-pressed="false">♥ 点赞 <span class="num">61</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city" data-key="城市 夜宵 烟火">
+        <div class="thumb"><span class="badge">城市记录</span>
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="深夜街边摊升腾热气的城市生活画面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>夜宵摊的十种声音</h3>
+          <p>把锅铲、油响、人声与远处引擎声剪辑成节奏段落，让人只用耳朵“看见”一条夜街。</p>
+          <div class="meta"><span>作者：何岸</span><span>03:54</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="89" aria-pressed="false">♥ 点赞 <span class="num">89</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="travel" data-key="远行 高原 星空">
+        <div class="thumb"><span class="badge">远行见闻</span>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="高原星空与旷野的延时摄影视频画面" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>高原上的四百张夜空</h3>
+          <p>连续八小时延时堆栈，配合现场风声，呈现荒原夜空的完整变化过程与拍摄背后的取舍。</p>
+          <div class="meta"><span>作者：沈青</span><span>04:47</span></div>
+          <div class="card-actions">
+            <button class="act like" data-n="112" aria-pressed="false">♥ 点赞 <span class="num">112</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ranking" aria-labelledby="ranking-title">
+  <div class="wrap">
+    <p class="kicker">PUBLIC REVIEW</p>
+    <h2 class="sec-title" id="ranking-title">评审榜单与社区反馈</h2>
+    <p class="sec-desc">每日大赛51视频的榜单由“专业评审 60% + 社区投票 40%”构成，每日 20:00 更新当日排名，作品不因粉丝体量获得额外加权。</p>
+    <div class="rank-wrap">
+      <div class="panel">
+        <h3>今日作品排名</h3>
+        <ol class="rank-list">
+          <li><span class="rank-no">1</span><div><strong>城市清晨三分钟</strong><span>林舟 · 综合评分 9.4</span></div></li>
+          <li><span class="rank-no">2</span><div><strong>高原上的四百张夜空</strong><span>沈青 · 综合评分 9.1</span></div></li>
+          <li><span class="rank-no">3</span><div><strong>一把刨子的四十年</strong><span>陈砚 · 综合评分 8.9</span></div></li>
+          <li><span class="rank-no">4</span><div><strong>夜宵摊的十种声音</strong><span>何岸 · 综合评分 8.7</span></div></li>
+          <li><span class="rank-no">5</span><div><strong>无人公路的第七天</strong><span>苏野 · 综合评分 8.5</span></div></li>
+          <li><span class="rank-no">6</span><div><strong>五种线条的呼吸</strong><span>吴笛 · 综合评分 8.3</span></div></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h3>评审关注维度</h3>
+        <p style="font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem">同一作品会在四个维度被拆分打分，再汇总为综合评分，帮助创作者看清短板。</p>
+        <ul class="rank-list">
+          <li><span class="rank-no">A</span><div><strong>叙事完成度</strong><span>开头是否留住人，结尾是否成立</span></div></li>
+          <li><span class="rank-no">B</span><div><strong>画面与声音</strong><span>曝光、构图、收音与混音质量</span></div></li>
+          <li><span class="rank-no">C</span><div><strong>剪辑节奏</strong><span>镜头长度与情绪推进是否匹配</span></div></li>
+          <li><span class="rank-no">D</span><div><strong>主题贴合</strong><span>是否回应当日赛道命题</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <p class="kicker">HOW IT WORKS</p>
+    <h2 class="sec-title" id="process-title">参赛流程：四步完成一次投稿</h2>
+    <p class="sec-desc">每日大赛51视频的投稿门槛不高，但审核标准明确。建议在拍摄前先确认当日命题，避免成片与赛道方向偏离。</p>
+    <div class="steps">
+      <div class="step">
+        <b>STEP 01</b>
+        <h3>确认当日命题</h3>
+        <p>每天上午 9:00 公布赛道主题与限制条件，包括时长区间、素材类型与是否允许空镜。</p>
+      </div>
+      <div class="step">
+        <b>STEP 02</b>
+        <h3>拍摄与制作</h3>
+        <p>按命题完成拍摄，建议使用 1080P 以上分辨率，现场收音优先，避免过度滤镜影响画面判断。</p>
+      </div>
+      <div class="step">
+        <b>STEP 03</b>
+        <h3>上传与审核</h3>
+        <p>提交成片与 200 字以内的创作说明，审核通常在 2 小时内完成，通过后自动进入当日展播池。</p>
+      </div>
+      <div class="step">
+        <b>STEP 04</b>
+        <h3>评审与反馈</h3>
+        <p>评审在 20:00 前完成打分，创作者可查看分项评价，入选前十的作品进入次日首页推荐位。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="insight" aria-labelledby="insight-title">
+  <div class="wrap">
+    <p class="kicker">CREATOR INSIGHT</p>
+    <h2 class="sec-title" id="insight-title">创作解析：把三分钟拍扎实</h2>
+    <p class="sec-desc">在每日大赛51视频的投稿中，最常见的失分点并非设备，而是结构松散。下面三条经验来自近三个月的高分作品复盘。</p>
+    <div class="article-grid">
+      <article class="article">
+        <h3>前八秒决定去留</h3>
+        <p>观众平均在第八秒做出是否继续观看的判断。高分作品通常把最具体的画面放在开头：一个动作、一句对话、一处不寻常的声音，而不是先铺环境再进入主题。</p>
+        <p>如果开头确实需要交代背景，可用一行字幕替代旁白，把时间留给画面本身。</p>
+      </article>
+      <article class="article">
+        <h3>声音是隐形的剪辑线</h3>
+        <p>不少投稿画面干净，但声音只有背景音乐。评审更看重现场声的层次：环境底噪、主体动作声与远处信息声，三者叠合起来，观众才会相信这个空间真实存在。</p>
+        <p>建议在剪辑时先关掉音乐，只用原声完成粗剪，再决定音乐进入的位置。</p>
+      </article>
+      <article class="article">
+        <h3>给结尾留一个余味</h3>
+        <p>三分钟作品不需要完整答案。高分结尾往往停在一个未完成的状态：人物转身、灯光熄灭、列车驶出画面。留白让观众在结束后仍继续思考，也更容易在评论区形成讨论。</p>
+        <p>切忌在最后十秒突然插入总结字幕，那会削弱前面建立的情绪。</p>
+      </article>
+      <article class="article">
+        <h3>赛道选择比题材更重要</h3>
+        <p>同一份素材放在不同赛道，评分可能相差明显。每日大赛51视频的命题往往带有明确指向，例如“手艺匠人”要求出现完整工序，“城市记录”强调真实场景与非摆拍。</p>
+        <p>投稿前通读一遍赛道说明，确认成片至少回应了其中两条限制，能有效降低初审退回的概率。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="sec-title" id="faq-title">常见问题</h2>
+    <div class="faq">
+      <details>
+        <summary>每日大赛51视频对拍摄设备有要求吗？</summary>
+        <p>没有强制品牌或机型限制。成片需达到 1080P 及以上，画面稳定、收音清晰即可。手机拍摄的作品同样可以取得高分，评审更关注内容完成度与镜头语言。</p>
+      </details>
+      <details>
+        <summary>一件作品可以同时投稿多个赛道吗？</summary>
+        <p>不可以。每部作品在当期只能归属于一条赛道，重复投稿会被系统合并到首次提交的赛道中。若素材有多个方向，建议重新剪辑成不同版本分别参赛。</p>
+      </details>
+      <details>
+        <summary>社区投票是否会被人为刷高？</summary>
+        <p>平台对同一账号的重复投票、短时间异常集中的点赞行为有识别机制，异常数据会在评审结算时剔除，因此最终排名以清洗后的数据为准。</p>
+      </details>
+      <details>
+        <summary>未入选展播的作品还能再投吗？</summary>
+        <p>可以。若因命题不符或画质问题未通过审核，创作者可根据退回说明修改后，在后续相同或相近赛道重新提交，原记录不会影响新的评分。</p>
+      </details>
+      <details>
+        <summary>平台会如何使用我上传的作品？</summary>
+        <p>作品仅用于当期赛道展播、榜单展示与必要的活动回顾，未经创作者同意不会用于商业广告投放。创作者可随时申请下架，下架后相关页面不再展示该片。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="join-title">
+  <div class="wrap">
+    <div class="cta">
+      <h2 id="join-title">订阅每日命题提醒</h2>
+      <p>留下邮箱，每天上午九点收到当日赛道主题与剪辑建议，不错过一次合适的命题。</p>
+      <form id="subForm" novalidate>
+        <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="email" type="email" placeholder="your@email.com" required>
+        <button class="btn btn-primary" type="submit">立即订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>每日大赛51视频</h3>
+        <p style="font-size:.88rem;margin:0 0 .6rem">面向创作者的原创短视频赛事与展播平台，以每日赛道、公开评审与高清展播，帮助好作品被更多人看到。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#tracks">今日赛道</a></li>
+          <li><a href="#ranking">评审榜单</a></li>
+          <li><a href="#process">参赛流程</a></li>
+          <li><a href="#insight">创作解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与规则</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+          <li><a href="#top-anchor">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每日大赛51视频 · 保留所有权利</span>
+      <span>每日大赛51视频 · 高清视频创作社区</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var q=document.getElementById('q');
+  var tip=document.getElementById('tip');
+  var curCat='all';
+  function apply(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var n=0;
+    cards.forEach(function(c){
+      var catOk=curCat==='all'||c.dataset.cat===curCat;
+      var text=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)n++;
+    });
+    if(n===0){tip.textContent='没有找到匹配的作品，试试其他关键词或切换赛道。';}
+    else if(kw){tip.textContent='搜索“'+q.value.trim()+'”共找到 '+n+' 部作品。';}
+    else{tip.textContent='共展示 '+n+' 部作品。';}
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      ch.classList.add('on');
+      curCat=ch.dataset.cat;
+      apply();
+    });
+  });
+  q.addEventListener('input',apply);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.card-actions .like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.n,10);
+      var on=btn.classList.toggle('on');
+      numEl.textContent=on?base+1:base;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.innerHTML=(on?'♥ 已赞 ':'♥ 点赞 ')+'<span class="num">'+numEl.textContent+'</span>';
+      showToast(on?'已为该作品点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.card-actions .fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该作品，可在个人中心查看':'已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('subForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请填写正确的邮箱地址');return;
+    }
+    showToast('订阅成功，每日九点为您推送赛道命题');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var top=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    top.classList.toggle('show',window.scrollY>420);
+  });
+  top.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,idx=-1;
+    targets.forEach(function(t,i){if(t&&t.offsetTop<=pos)idx=i;});
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  });
+})();
+</script>
+</body>
+</html>
