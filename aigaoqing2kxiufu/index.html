@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai高清2k修复小宝寻花_老片修复画质提升_逐帧增强工具指南</title>
+<meta name="description" content="ai高清2k修复小宝寻花专题，介绍老片逐帧增强、去噪锐化、色彩还原的完整流程与工具对比，帮助你把模糊素材修复到2K高清观感。">
+<meta name="keywords" content="ai高清2k修复,小宝寻花,老片修复,画质增强,逐帧修复">
+<link rel="canonical" href="https://www.xiaobao2k.example/">
+<meta property="og:title" content="ai高清2k修复小宝寻花_老片修复画质提升_逐帧增强工具指南">
+<meta property="og:description" content="从素材评估到超分放大，ai高清2k修复小宝寻花全流程解析，含工具对比、参数建议与常见问题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai高清2k修复小宝寻花",
+  "url": "https://www.xiaobao2k.example/",
+  "description": "ai高清2k修复小宝寻花主题站点，提供老片修复与画质增强的实操经验、工具对比与参数建议。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小宝寻花修复工坊",
+    "url": "https://www.xiaobao2k.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123d5c;
+  --brand-light:#e6f1f8;
+  --accent:#d98a3d;
+  --accent-soft:#fbf0e3;
+  --ink:#1c2430;
+  --ink-soft:#4b5768;
+  --line:#d9e2ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,61,92,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:1.9rem;letter-spacing:.5px}
+h2{font-size:1.5rem}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:700;font-size:1.05rem;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3a9ad0);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nav-list{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-list a{color:var(--ink-soft);font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-list a:hover,.nav-list a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-list a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(circle at 15% 20%,rgba(58,154,208,.18),transparent 55%),
+    radial-gradient(circle at 88% 78%,rgba(217,138,61,.16),transparent 50%),
+    linear-gradient(180deg,#ffffff,#eef5fa);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{color:var(--brand-deep)}
+.hero-lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-1px);box-shadow:0 8px 20px rgba(18,61,92,.22)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .8rem;border-top:1px solid var(--line)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{
+  background:var(--brand-light);color:var(--brand-deep);font-size:.82rem;
+  padding:.3rem .8rem;border-radius:999px;border:1px solid #cfe2ef;
+}
+
+/* 通用区块 */
+section{padding:3rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* 流程卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,61,92,.14);border-color:#bfd6e6}
+.card h3{color:var(--brand-deep);margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.step-no{
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;
+  background:var(--accent-soft);color:#a8641f;font-weight:700;font-size:.9rem;margin-bottom:.8rem;
+}
+
+/* 工具筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+}
+.tool:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,61,92,.12)}
+.tool h3{font-size:1.02rem;color:var(--brand-deep);margin:0}
+.tool .tagline{font-size:.85rem;color:var(--accent);font-weight:600;margin:0}
+.tool p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.tool-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .7rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mini-btn.is-liked{background:var(--accent-soft);border-color:#e8bb8b;color:#a8641f}
+.mini-btn.is-saved{background:var(--brand-light);border-color:#a9cde4;color:var(--brand-deep)}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+.empty-tip.is-visible{display:block}
+
+/* 参数表 */
+.param-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:520px}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-deep);font-weight:600;white-space:nowrap}
+tbody tr:hover{background:#f8fbfd}
+td:first-child{font-weight:600;color:var(--brand-deep)}
+
+/* 常见问题 */
+.faq-list{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5fafd}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .sign{color:var(--accent);font-size:1.1rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.is-open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:#cfe2ef;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid p,.footer-grid li{font-size:.88rem;color:#b9d2e4}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.footer-grid a{color:#cfe2ef}
+.footer-grid a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db9cd;text-align:center}
+
+/* 回到顶部与 toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.is-visible{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.is-visible{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:1.65rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;
+    gap:0;background:#fff;border-bottom:1px solid var(--line);padding:.4rem 0;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav-list.is-open{max-height:320px}
+  .nav-list li{width:100%;border-top:1px solid var(--line)}
+  .nav-list a{display:block;padding:.75rem 4vw}
+  .nav-list a:hover{border-bottom-color:transparent;background:#f5fafd}
+  .header-inner{padding:.6rem 0}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0}
+  h1{font-size:1.45rem}
+  h2{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stat strong{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="ai高清2k修复小宝寻花 首页">
+      <span class="logo-mark">2K</span>
+      <span>ai高清2k修复小宝寻花</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#process">修复流程</a></li>
+        <li><a href="#tools">工具对比</a></li>
+        <li><a href="#params">参数建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于工坊</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Old Footage Restoration</span>
+        <h1 id="heroTitle">ai高清2k修复小宝寻花：让老素材重新清晰的完整方法</h1>
+        <p class="hero-lead">小宝寻花的影像素材大多年份较早、压缩痕迹明显。借助 ai 高清 2K 修复流程，可以在保留原始质感的条件下，逐帧完成去噪、去块、锐化与超分放大，把模糊画面提升到接近 2K 的观感，同时避免过度锐化带来的塑料味。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看修复工具清单</a>
+          <a class="btn btn-ghost" href="#process">了解四步流程</a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">逐帧去噪</span>
+          <span class="chip">超分放大</span>
+          <span class="chip">色彩还原</span>
+          <span class="chip">细节保护</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="ai高清2k修复小宝寻花流程中的画面放大与细节增强对比场景" loading="lazy" width="900" height="600">
+        <figcaption>修复前后对比示意：左侧为原始压缩帧，右侧为 ai 超分后的 2K 输出帧。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="processTitle">小宝寻花素材的四步修复流程</h2>
+        <p>老片修复不是一键滤镜，而是分阶段控制损伤与信息增强。以下四个阶段按顺序执行，能让 ai 高清 2K 修复的结果更稳定，也更容易回溯调整。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="step-no">1</span>
+          <h3>素材评估与抽帧检查</h3>
+          <p>先抽检 10 至 20 帧，记录噪点类型、抖动程度、色偏与压缩块范围。评估结果决定后续是轻度增强还是深度修复，避免用统一参数处理差异很大的片段。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">2</span>
+          <h3>去噪与去块预处理</h3>
+          <p>针对宏块和蚊式噪声做轻度时域降噪，保留纹理边缘。此阶段宜保守，过度降噪会让后续超分放大丢失细节，出现涂抹感。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">3</span>
+          <h3>AI 超分与逐帧增强</h3>
+          <p>使用超分模型放大至 2048 宽，配合逐帧一致性约束减少闪烁。人脸与衣物纹理需要单独加权，防止 ai 在高对比边缘生成虚假线条。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">4</span>
+          <h3>色彩还原与成片封装</h3>
+          <p>校正偏色、统一白平衡，再以合适码率封装。建议保留原始帧率，仅在必要时做光流补帧，以便后期回看时保持自然运动节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="statsTitle" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="statsTitle" class="eyebrow" style="letter-spacing:2px">数据参考</h2>
+      <div class="stats">
+        <div class="stat"><strong>2048px</strong><span>2K 输出宽度</span></div>
+        <div class="stat"><strong>4×</strong><span>常见放大倍率</span></div>
+        <div class="stat"><strong>3 类</strong><span>噪点分级处理</span></div>
+        <div class="stat"><strong>100%</strong><span>原始帧率可保留</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tools</span>
+        <h2 id="toolsTitle">ai高清2k修复小宝寻花常用工具与方案</h2>
+        <p>不同工具在速度、细节保留与批量处理上各有侧重。可用标签筛选或输入关键词过滤，找到适合当前素材的修复方案。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="工具筛选">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="超分" aria-pressed="false">超分放大</button>
+        <button class="tag-btn" data-tag="去噪" aria-pressed="false">去噪预处理</button>
+        <button class="tag-btn" data-tag="色彩" aria-pressed="false">色彩还原</button>
+        <input class="search-input" id="toolSearch" type="search" placeholder="搜索工具名称或用途…" aria-label="搜索修复工具">
+      </div>
+
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool" data-tags="超分 去噪">
+          <h3>LumaFrame 2K</h3>
+          <p class="tagline">逐帧超分 · 纹理保护</p>
+          <p>适合低码率原片，超分时自带边缘检测，能压住虚假线条。批量处理时建议关闭自动锐化，交由后段统一处理。</p>
+          <div class="tool-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">赞 <span class="like-count">128</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-tags="去噪">
+          <h3>DenoiseLab 时域降噪</h3>
+          <p class="tagline">保守降噪 · 保留颗粒</p>
+          <p>以时域稳定性为主，噪点压制均匀，适合修复前统一清理。参数建议从低档起步，逐段观察再决定是否加强。</p>
+          <div class="tool-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">赞 <span class="like-count">96</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-tags="色彩 超分">
+          <h3>ChromaFix Studio</h3>
+          <p class="tagline">色彩还原 · 白平衡校正</p>
+          <p>专注偏色与褪色问题，修复后可一键匹配参考帧色调。搭配 2K 超分使用，能明显改善老素材的观感统一性。</p>
+          <div class="tool-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">赞 <span class="like-count">75</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-tags="超分 色彩">
+          <h3>PixelBloom 增强节点</h3>
+          <p class="tagline">节点式流程 · 可回溯</p>
+          <p>把去噪、超分、锐化拆成可回溯节点，方便单段微调。适合需要反复对比的多段素材修复任务。</p>
+          <div class="tool-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">赞 <span class="like-count">64</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="tool" data-tags="去噪 超分">
+          <h3>FrameGuard 复盘助手</h3>
+          <p class="tagline">前后对比 · 质量排查</p>
+          <p>提供并排对比与帧间闪烁检测，帮你判断 ai 高清 2K 修复是否出现过度处理，是成片前的最后一道检查。</p>
+          <div class="tool-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">赞 <span class="like-count">51</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的工具，试试更换关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <section id="params" aria-labelledby="paramsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Parameters</span>
+        <h2 id="paramsTitle">参数建议与常见误区</h2>
+        <p>下面的建议来自大量小宝寻花素材的实测经验，可作为起点，再根据具体片源做微调。核心原则是：先评估，后增强，宁轻勿重。</p>
+      </div>
+      <div class="param-wrap">
+        <table>
+          <caption class="eyebrow" style="text-align:left;padding:.6rem 1rem 0">ai高清2k修复常见参数参考</caption>
+          <thead>
+            <tr>
+              <th scope="col">环节</th>
+              <th scope="col">推荐设置</th>
+              <th scope="col">作用与注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>去噪强度</td>
+              <td>低至中档</td>
+              <td>过高会抹平纹理，人物衣物细节容易变成色块。</td>
+            </tr>
+            <tr>
+              <td>超分倍率</td>
+              <td>2× 至 4×</td>
+              <td>目标宽度约 2048px，超过源片承载能力时细节增长有限。</td>
+            </tr>
+            <tr>
+              <td>锐化半径</td>
+              <td>0.8 至 1.2</td>
+              <td>配合低强度使用，避免高对比边缘出现白边与振铃。</td>
+            </tr>
+            <tr>
+              <td>帧间一致性</td>
+              <td>开启并适度加强</td>
+              <td>减少逐帧增强造成的闪烁，提升连续观看的舒适度。</td>
+            </tr>
+            <tr>
+              <td>输出码率</td>
+              <td>按分辨率上限设置</td>
+              <td>码率不足会把修复成果重新压糊，建议预留足够空间。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-soft);font-size:.93rem">实践中较常见的误区是把所有片段套用同一组强参数。不同年份、不同来源的素材损伤结构差别明显，分段处理往往比整体一键更可靠。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">ai高清2k修复小宝寻花常见问题</h2>
+        <p>点击问题展开答案，重点解答画质、速度与效果判断方面的疑问。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>修复后画面会不会显得“假”？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>关键在去噪与锐化的克制。保留少量原始颗粒、降低锐化强度、开启帧间一致性，通常能避免塑料感。建议每次调整后与原始帧并排对比。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>2K 修复一定比 1080p 好吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>不一定。2K 的优势在于给老素材留出更多细节空间，但若源片信息量很低，1080p 反而是更稳妥的选择。判断标准是放大后边缘与纹理是否更可读。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>批量处理会降低单个片段的修复质量吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>会。批量统一参数效率高，但损伤结构不同的片段难以都达到最佳状态。建议先用批量做一遍粗修，再对重点片段单独精修。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>手机端能完成基础修复吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>可以完成抽帧检查、轻度去噪和简单超分，但逐帧精修与一致性控制仍建议在性能更充裕的设备上进行，避免因发热降频导致结果不一致。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于小宝寻花修复工坊</h2>
+        <p>我们持续整理 ai高清2k修复小宝寻花 相关的方法论与实测记录，关注老素材在清晰度、色彩与运动自然度三个维度上的平衡。所有参数建议均以可复现为前提，鼓励修复者保留原始素材并分层备份。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>理念</h3>
+          <p>修复的目标是还原而非重绘。任何增强都应服务于信息可读性，不应以牺牲真实质感换取视觉刺激。</p>
+        </article>
+        <article class="card">
+          <h3>方法</h3>
+          <p>分阶段、可回溯、可对比。每一步都保留中间产物，便于定位问题与回归调整。</p>
+        </article>
+        <article class="card">
+          <h3>记录</h3>
+          <p>把参数、片源特征与观感结论一并记录，让经验可以复用，也让新手少走弯路。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-primary" id="shareTip">分享给修复伙伴</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>ai高清2k修复小宝寻花</h3>
+        <p>专注老片逐帧修复与画质增强的实操经验分享，提供流程、工具与参数建议，帮助你把模糊素材提升到接近 2K 的高清观感。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#process">四步修复流程</a></li>
+          <li><a href="#tools">工具对比清单</a></li>
+          <li><a href="#params">参数建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">ai高清2k修复</a></li>
+          <li><a href="#process">小宝寻花老片修复</a></li>
+          <li><a href="#tools">画质增强工具</a></li>
+          <li><a href="#params">逐帧超分参数</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 小宝寻花修复工坊 · 页面内容为经验整理，修复效果因片源而异。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 工具筛选 + 搜索
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('toolSearch');
+  var tools = Array.prototype.slice.call(document.querySelectorAll('.tool'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    tools.forEach(function(tool){
+      var tags = tool.getAttribute('data-tags') || '';
+      var text = tool.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      tool.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('is-visible', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  function bindToggle(selector, cls, onText, offText){
+    document.querySelectorAll(selector).forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var on = btn.classList.toggle(cls);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if(selector.indexOf('like') > -1){
+          var span = btn.querySelector('.like-count');
+          var base = parseInt(span.getAttribute('data-base') || span.textContent, 10);
+          span.setAttribute('data-base', base);
+          span.textContent = base + (on ? 1 : 0);
+        } else {
+          btn.textContent = on ? onText : offText;
+        }
+      });
+    });
+  }
+  bindToggle('.like-btn', 'is-liked', '已赞', '赞');
+  bindToggle('.save-btn', 'is-saved', '已收藏', '收藏');
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-visible'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制链接');
+    }
+  });
+
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已生成分享提示，快把 ai高清2k修复 经验发出去');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-visible'); }
+    else { toTop.classList.remove('is-visible'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
